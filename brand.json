@@ -1,0 +1,14 @@
+{
+  "handle": "",
+  "colors": {
+    "bg": "#0b1020",
+    "text": "#f4f1ea",
+    "dim": "#7d87a3",
+    "accent": "#ffb52e",
+    "accent2": "#4cc9f0",
+    "bad": "#ff5d5d"
+  },
+  "font": "Figtree",
+  "voice": "am_michael",
+  "speed": 1.12
+}

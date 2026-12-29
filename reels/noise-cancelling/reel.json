@@ -1,0 +1,13 @@
+{
+  "title": "Silence is made of sound",
+  "caption": "Your headphones cancel noise by playing its exact opposite.\n\nWhat should I take apart next?\n\n#science #headphones #howitworks",
+  "scenes": [
+    { "id": "hook", "say": "Noise cancelling headphones play extra sound, to make silence." },
+    { "id": "air", "say": "Sound is just air, pushing and pulling." },
+    { "id": "mic", "say": "So a tiny mic on the outside listens to the noise coming in." },
+    { "id": "flip", "say": "A chip flips that wave upside down, and the speaker plays the flipped copy." },
+    { "id": "cancel", "say": "Every push meets a pull, and they add up to almost nothing.", "hold": 0.3 },
+    { "id": "limits", "say": "It's great at a steady hum, like a plane engine. But a sudden shout is too fast, so it slips through." },
+    { "id": "end", "say": "So that silence you hear? It's two sounds, cancelling out." }
+  ]
+}
